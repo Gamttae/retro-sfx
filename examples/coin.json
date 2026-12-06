@@ -1,0 +1,35 @@
+{
+  "software": "retro-sfx",
+  "version": 1,
+  "sound": {
+    "name": "coin",
+    "wave": "square",
+    "duration": 0.36,
+    "freq": 987.77,
+    "freq_end": null,
+    "slide": "exp",
+    "slide_steps": 0,
+    "duty": 0.5,
+    "attack": 0.001,
+    "decay": 0.12,
+    "sustain": 0.45,
+    "release": 0.08,
+    "vibrato_rate": 0.0,
+    "vibrato_cents": 0.0,
+    "arpeggio": [
+      987.77,
+      1318.51
+    ],
+    "arp_step": 0.07,
+    "noise_mix": 0.0,
+    "lowpass": null,
+    "lowpass_end": null,
+    "highpass": null,
+    "crush": 16,
+    "decimate": 1,
+    "rate": 22050,
+    "seed": 0,
+    "peak": -1.0
+  },
+  "description": "two-note rising arpeggio, the classic pickup"
+}

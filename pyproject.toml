@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retro-sfx"
+version = "0.1.0"
+description = "Zero-dependency procedural 8-bit game sound effect generator: eight presets, waveforms, ADSR, sweeps, arpeggios, filters and bitcrush to 16-bit WAV"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Gamttae" }]
+keywords = ["sfx", "game-audio", "chiptune", "8-bit", "procedural", "wav", "sound-design", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+  "Topic :: Games/Entertainment",
+]
+
+[project.scripts]
+retro-sfx = "retro_sfx.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/Gamttae/retro-sfx"
+
+[tool.setuptools]
+packages = ["retro_sfx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["UP006", "UP007", "UP035", "UP031", "UP045"]
